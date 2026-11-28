@@ -32,7 +32,7 @@ Blog: https://sefeoglu.github.io/
 
 - 📰 **Journal Paper** — *"Large Language Models for Continual Relation Extraction"* [IEEE Access](https://ieeexplore.ieee.org/document/11478401/).
 
-- 🎉 **Journal Article** — *"SHACL-Based Symbolic Memory for Continual Relation Extraction"* accepted to the **Journal of Web Semantics** (Special Issue on Knowledge Engineering Automation) (accepted).
+- 🎉 **Journal Article** — *"SHACL-Based Symbolic Memory for Continual Relation Extraction and Hallucination Resolution"*  [Journal of Web Semantics](https://www.sciencedirect.com/science/article/pii/S1570826826000181?via%3Dihub) (Special Issue on Knowledge Engineering Automation) (accepted).
 
 ---
 
