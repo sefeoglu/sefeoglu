@@ -8,7 +8,6 @@ I build **trustworthy, continually learning AI systems that turn unstructured te
 [![Blog](https://img.shields.io/badge/Website-sefeoglu.github.io-222222?logo=githubpages&logoColor=white)](https://sefeoglu.github.io/)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?logo=gmail&logoColor=white)](mailto:sefikaefeoglu@gmail.com)
 
-> 🎓 **Open to postdoctoral positions** in knowledge graphs, neuro-symbolic AI, continual learning, and trustworthy LLMs. Feel free to [reach out](mailto:sefikaefeoglu@gmail.com).
 
 ---
 
